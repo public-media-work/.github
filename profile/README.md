@@ -12,7 +12,6 @@ Station staff install the plugins from a single marketplace that works in Claude
 | Repository | Description | Language | Last push |
 |---|---|---|---|
 | [pbswi-claude-skills](https://github.com/public-media-work/pbswi-claude-skills) | Proven Claude workflows specific to digital production work at PBS Wisconsin. Vetted and tested by us, usable to anyone in the public media ecosystem! | Python | 2026-11-24 |
-| [pbswi-core-skills](https://github.com/public-media-work/pbswi-core-skills) | Crucial, daily-driver skills — original or adapted with citations — that make life easier working in public media. |  | 2026-11-24 |
 <!-- END:public-repos -->
 
 ## Plugins and tools
