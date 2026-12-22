@@ -1,7 +1,6 @@
 # .github
 
-Org-wide files for [public-media-work](https://github.com/public-media-work), work for public media institutions by @mriechers.
-
+Org-wide files for [PBSWI Digital](https://github.com/pbswi-digital)
 ## How this repo works
 
 `profile/README.md` is the org's landing page on GitHub. It has two generated regions between HTML comment markers, and everything outside them is written by hand:
